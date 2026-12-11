@@ -104,7 +104,7 @@ function obterHistoriaClube(time) {
 
 export default function Home() {
   const API_URL =
-    process.env.NEXT_PUBLIC_API_URL || "http://localhost:3001";
+    process.env.NEXT_PUBLIC_API_URL || "https://localhost:3001";
 
   const [times, setTimes] = useState([]);
   const [search, setSearch] = useState("");
